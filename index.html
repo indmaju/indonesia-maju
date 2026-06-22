@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materi Jaringan Komputer Dasar</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0077ff,#00c3ff);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+header p{
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#0077ff;
+    margin-bottom:15px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.flow{
+    background:#eef6ff;
+    border-left:5px solid #0077ff;
+    padding:20px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Jaringan Komputer Dasar</h1>
+    <p>Materi Kabel Jaringan, Wi-Fi, IP Address, dan Pengujian Koneksi</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>1. Pengertian Jaringan Komputer</h2>
+        <p>
+            Jaringan komputer adalah kumpulan perangkat yang saling terhubung
+            untuk berbagi data, sumber daya, dan layanan menggunakan media
+            komunikasi tertentu.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>2. Media Transmisi</h2>
+
+        <div class="grid">
+
+            <div>
+                <h3>Straight Through</h3>
+                <p>
+                    Digunakan untuk menghubungkan perangkat yang berbeda jenis.
+                </p>
+                <ul>
+                    <li>PC ↔ Switch</li>
+                    <li>Router ↔ Switch</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Cross Over</h3>
+                <p>
+                    Digunakan untuk menghubungkan perangkat yang sejenis.
+                </p>
+                <ul>
+                    <li>PC ↔ PC</li>
+                    <li>Switch ↔ Switch</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Roll Over</h3>
+                <p>
+                    Digunakan untuk menghubungkan komputer ke port console
+                    router atau switch untuk konfigurasi.
+                </p>
+            </div>
+
+            <div>
+                <h3>Wi-Fi</h3>
+                <p>
+                    Teknologi jaringan tanpa kabel yang menggunakan gelombang radio.
+                </p>
+                <ul>
+                    <li>SSID</li>
+                    <li>Access Point</li>
+                    <li>WPA2/WPA3 Security</li>
+                    <li>2.4 GHz & 5 GHz</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>3. Perangkat Jaringan</h2>
+
+        <div class="grid">
+
+            <div>
+                <h3>PC / Laptop</h3>
+                <p>Digunakan sebagai client atau server.</p>
+            </div>
+
+            <div>
+                <h3>Switch</h3>
+                <p>Menghubungkan banyak perangkat dalam satu jaringan.</p>
+            </div>
+
+            <div>
+                <h3>Router</h3>
+                <p>Menghubungkan jaringan yang berbeda.</p>
+            </div>
+
+            <div>
+                <h3>Access Point</h3>
+                <p>Menyediakan akses jaringan melalui Wi-Fi.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>4. IP Address</h2>
+
+        <p>
+            IP Address adalah alamat unik yang digunakan untuk mengidentifikasi
+            perangkat dalam jaringan.
+        </p>
+
+        <br>
+
+        <ul>
+            <li><strong>IPv4:</strong> 192.168.1.10</li>
+            <li><strong>Subnet Mask:</strong> 255.255.255.0</li>
+            <li><strong>Gateway:</strong> 192.168.1.1</li>
+            <li><strong>DNS:</strong> 8.8.8.8</li>
+        </ul>
+
+        <br>
+
+        <h3>Contoh Konfigurasi Static IP</h3>
+
+        <ul>
+            <li>IP Address : 192.168.1.10</li>
+            <li>Subnet Mask : 255.255.255.0</li>
+            <li>Gateway : 192.168.1.1</li>
+            <li>DNS : 8.8.8.8</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>5. DHCP (Dynamic Host Configuration Protocol)</h2>
+
+        <p>
+            DHCP adalah layanan yang memberikan IP Address secara otomatis
+            kepada perangkat yang terhubung ke jaringan.
+        </p>
+
+        <ul>
+            <li>Tidak perlu mengatur IP secara manual.</li>
+            <li>Memudahkan administrasi jaringan.</li>
+            <li>Biasa digunakan pada router rumah dan kantor.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>6. Pengujian Jaringan</h2>
+
+        <div class="grid">
+
+            <div>
+                <h3>IPCONFIG</h3>
+                <p>Melihat konfigurasi IP pada Windows.</p>
+                <code>ipconfig</code>
+            </div>
+
+            <div>
+                <h3>PING</h3>
+                <p>Menguji konektivitas antar perangkat.</p>
+                <code>ping 192.168.1.1</code>
+            </div>
+
+            <div>
+                <h3>TRACERT</h3>
+                <p>Melihat jalur paket menuju tujuan.</p>
+                <code>tracert google.com</code>
+            </div>
+
+            <div>
+                <h3>NSLOOKUP</h3>
+                <p>Menguji layanan DNS.</p>
+                <code>nslookup google.com</code>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>7. Troubleshooting Dasar</h2>
+
+        <ul>
+            <li>Periksa kabel jaringan.</li>
+            <li>Periksa konektor RJ45.</li>
+            <li>Periksa lampu indikator LAN.</li>
+            <li>Pastikan IP Address benar.</li>
+            <li>Periksa Gateway dan DNS.</li>
+            <li>Lakukan pengujian menggunakan Ping.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Alur Praktikum Jaringan</h2>
+
+        <div class="flow">
+            Buat Kabel ➜ Hubungkan Perangkat ➜ Atur IP Address ➜
+            Cek IP (ipconfig) ➜ Ping Antar Perangkat ➜ Ping Gateway ➜
+            Ping Internet ➜ Troubleshooting Jika Gagal
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Materi Jaringan Komputer Dasar © 2026</p>
+</footer>
+
+</body>
+</html>
